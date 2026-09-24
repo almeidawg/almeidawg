@@ -1,6 +1,6 @@
 # William Almeida — Full Stack Developer & AI Systems Builder
 
-**CEO Grupo WG Almeida · Fundador WG.build tech · 14 anos de experiência empresarial**
+**CEO Grupo WG Almeida · Fundador WG.build tech · 15 anos de experiência empresarial**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-almeidawg-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/almeidawg)
 [![Website](https://img.shields.io/badge/Site-wgalmeida.com.br-22c55e?style=flat&logo=google-chrome)](https://wgalmeida.com.br)
@@ -12,7 +12,7 @@
 
 Não entrego código. Entrego produto em produção.
 
-Com 14 anos de experiência real em gestão empresarial, construção civil e tecnologia, construo sistemas completos — do zero até o ar — usando arquitetura moderna e automação inteligente como motor de escala. Cada linha de código resolve um problema de negócio que eu conheço por dentro.
+Com 15 anos de experiência real em gestão empresarial, construção civil e tecnologia, construo sistemas completos — do zero até o ar — usando arquitetura moderna e automação inteligente como motor de escala. Cada linha de código resolve um problema de negócio que eu conheço por dentro.
 
 Fundei a **WG.build tech** para transformar essa capacidade em serviço: sistemas web, plataformas SaaS, automações, e-commerces, games e projetos transmídia — tudo desenvolvido com velocidade e profundidade de quem entende o problema antes de escrever a primeira linha.
 
