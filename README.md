@@ -22,7 +22,7 @@ Fundei a **WG.build tech** para transformar essa capacidade em serviço: sistema
 
 Também mantenho um repositório público com padrões reutilizáveis de engenharia, governança Git e templates de operação:
 
-- [public-standards-wg](https://github.com/almeidawg/public-standards-wg) — templates de `AGENTS.md`, política de visibilidade Git, checklist de publicação e base sanitizada para novos projetos.
+- [public-standards-wg](https://github.com/almeidawg/public-standards-wg) — templates de `AGENTS.md`, política de visibilidade Git, checklist de publicação, base sanitizada para novos projetos, e duas ferramentas extraídas de produção real: [coordenação entre múltiplos agentes de IA escrevendo no mesmo repositório](https://github.com/almeidawg/public-standards-wg/tree/main/scripts/agent-coordination) (write-lock com TTL + ledger de handoff) e um [detector de schema drift silencioso](https://github.com/almeidawg/public-standards-wg/tree/main/scripts/schema-usage-guard) entre código e banco Supabase.
 
 ---
 
