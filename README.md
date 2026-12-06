@@ -1,125 +1,29 @@
-# William Almeida — Full Stack Developer & AI Systems Builder
+# William Almeida | AI Systems & Full-Stack Engineer
 
-**CEO Grupo WG Almeida · Fundador WG.build tech · 15 anos de experiência empresarial**
+Founder of WG Build.tech · Brazil · Open to remote contracts and project-based engagements
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-almeidawg-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/almeidawg)
-[![Website](https://img.shields.io/badge/Site-wgalmeida.com.br-22c55e?style=flat&logo=google-chrome)](https://wgalmeida.com.br)
-[![Email](https://img.shields.io/badge/Email-william@wgalmeida.com.br-EA4335?style=flat&logo=gmail)](mailto:william@wgalmeida.com.br)
+I build AI-powered software and automation systems that solve real business problems. My focus is reliable agentic workflows, full-stack SaaS, and the engineering practices needed to move from prototype to production.
 
----
+## Developer tools and engineering work
 
-## Sobre mim
+- [Multi-agent coordination](https://github.com/almeidawg/public-standards-wg/tree/main/scripts/agent-coordination) — repository-scoped session claims, worktree-aware coordination and an append-only handoff ledger.
+- [Supabase schema usage guard](https://github.com/almeidawg/public-standards-wg/tree/main/scripts/schema-usage-guard) — checks source-code references against database schema contracts using a selected Git ref.
+- [Engineering standards and agent templates](https://github.com/almeidawg/public-standards-wg) — reusable project governance, agent instructions and quality checks.
+- [WG Almeida website](https://github.com/almeidawg/00-site-wgalmeida) — public institutional website repository.
 
-Não entrego código. Entrego produto em produção.
+## How I can help
 
-Com 15 anos de experiência real em gestão empresarial, construção civil e tecnologia, construo sistemas completos — do zero até o ar — usando arquitetura moderna e automação inteligente como motor de escala. Cada linha de código resolve um problema de negócio que eu conheço por dentro.
+- Build and integrate AI agents, MCP tools and business automations.
+- Design and implement SaaS applications with React, Next.js, TypeScript, Node.js, PostgreSQL and Supabase.
+- Diagnose and improve existing applications, release workflows and multi-agent development processes.
+- Translate business requirements into implementation plans, tests and maintainable software.
 
-Fundei a **WG.build tech** para transformar essa capacidade em serviço: sistemas web, plataformas SaaS, automações, e-commerces, games e projetos transmídia — tudo desenvolvido com velocidade e profundidade de quem entende o problema antes de escrever a primeira linha.
+My background combines business leadership and hands-on software engineering. I approach technical work with attention to the business outcome, operational risks and evidence of delivery.
 
----
+## Let's work together
 
-## Standards Públicos
+Available for remote freelance projects, technical consulting and contract engagements.
 
-Também mantenho um repositório público com padrões reutilizáveis de engenharia, governança Git e templates de operação:
+[LinkedIn](https://linkedin.com/in/almeidawg) · [Website](https://wgalmeida.com.br) · [Email](mailto:william@wgalmeida.com.br)
 
-- [public-standards-wg](https://github.com/almeidawg/public-standards-wg) — templates de `AGENTS.md`, política de visibilidade Git, checklist de publicação, base sanitizada para novos projetos, e duas ferramentas extraídas de produção real: [coordenação entre múltiplos agentes de IA escrevendo no mesmo repositório](https://github.com/almeidawg/public-standards-wg/tree/main/scripts/agent-coordination) (write-lock com TTL + ledger de handoff) e um [detector de schema drift silencioso](https://github.com/almeidawg/public-standards-wg/tree/main/scripts/schema-usage-guard) entre código e banco Supabase.
-
----
-
-## Resultados Auditados
-
-### Site Institucional — wgalmeida.com.br
-
-| Métrica | Desktop | Mobile |
-|---|---|---|
-| Performance | 🟢 99 | 🟢 90 |
-| Accessibility | 🟢 92 | 🟢 96 |
-| Best Practices | 🟢 96 | 🟢 100 |
-| SEO | 🟢 100 | 🟢 100 |
-
-**Core Web Vitals (desktop):** FCP 0.4s · LCP 0.8s · TBT 10ms · CLS 0.047
-
-### CRM/ERP — WG Easy
-
-- 285+ clientes ativos em produção
-- R$ 10M+ em operações gerenciadas
-- 12 anos de dados financeiros migrados
-- Módulos: clientes, financeiro, catálogo, dashboard, permissões, WhatsApp
-
----
-
-## Stack Técnica
-
-**Frontend**
-`React 18` `Next.js 14` `TypeScript` `Tailwind CSS` `Vite`
-
-**Backend & Database**
-`Supabase` `PostgreSQL` `Node.js` `Express.js` `REST APIs`
-
-**Automação & IA**
-`AI Workflow Design` `Prompt Engineering Avançado` `Sistemas Multi-modo` `Pipelines de IA para Produção`
-
-**Infra & DevOps**
-`Vercel` `Turborepo` `Git` `CI/CD`
-
-**Especialidades**
-`Web Performance Engineering` `SEO Técnico` `Game Development (Canvas 2D)` `E-commerce` `EdTech` `Transmídia`
-
----
-
-## Ecossistema WG.build tech — 15 Projetos
-
-| Projeto | Tipo | Status |
-|---|---|---|
-| **WG Easy** | ERP Corporativo com automação embarcada | 🟢 Em Desenvolvimento Ativo |
-| **Site WG Almeida** | Site Institucional Premium | 🟢 Em Produção |
-| **Easy Trader** | Automação de Trading Quantitativo | 🔵 Em Desenvolvimento |
-| **Gustavo Keys** | Plataforma EdTech de Teclado Online | 🟡 MVP — Pronto p/ Lançamento |
-| **Horizons Template** | Boilerplate React+Vite Enterprise | 🟢 Template Ativo |
-| **Método Torre** | Plataforma SaaS de Treinamento Corporativo | 🔵 MVP Avançado |
-| **O Pequeno Will** | Projeto Transmídia Infantil | 🟢 Em Produção Ativa |
-| **Marcenaria Online** | E-commerce SaaS de Móveis Sob Medida | 🟡 Prototipagem Avançada |
-| **Rabisco e o Museu Mágico** | Game 2D com Engine Própria em JS puro | 🔵 Alpha Jogável |
-| **Uno Mas Vinho & Cia** | E-commerce de Vinhos Premium | 🟢 Em Produção |
-| **Easy Locker** | Smart Lockers via WhatsApp/SMS (SaaS) | 🟢 Em Produção |
-| **WG.build tech** | Site Agência + Agente de Propostas Automáticas | 🟢 Em Produção |
-| **William Almeida HUB** | Portal Digital Pessoal | 🟢 Em Produção |
-| **Portfolio Kauã Gabriel** | Portfolio Multimídia Profissional | ✅ Compilado |
-| **Documentação Raissa Schuh** | Pacote Franquia Blanc Salvador | ✅ Em Uso Ativo |
-
----
-
-## Competências Comprovadas por Projeto
-
-| Competência | Prova |
-|---|---|
-| Web Performance Engineering | Lighthouse 99/100 desktop |
-| Core Web Vitals | LCP 0.8s · TBT 10ms · CLS 0.047 |
-| SEO Técnico | 100/100 desktop e mobile |
-| Acessibilidade (WCAG) | 92/96 nos dois dispositivos |
-| SSR/SSG com Next.js | FCP 0.4s — só possível com server-side |
-| AI Workflow Design | ERP completo + agente de propostas em produção |
-| TypeScript / React | Codebase de escala empresarial |
-| Supabase / PostgreSQL | Auth, Storage, Realtime, 12 anos de dados |
-| Game Development | Engine 2D do zero em JS puro |
-| Transmídia | Série infantil elegível Lei Paulo Gustavo |
-| EdTech | Plataforma com teclado virtual e síntese real |
-| E-commerce | 2 lojas em produção + 1 SaaS em prototipagem |
-
----
-
-## Skills para Contato
-
-Se você precisa de:
-
-- Sistema completo em produção (ERP, CRM, plataforma SaaS)
-- Site de alta performance com SEO e acessibilidade
-- Automação inteligente de processos de negócio
-- E-commerce, EdTech ou plataforma de nicho
-- Consultoria técnica em arquitetura e performance
-
-→ [LinkedIn](https://linkedin.com/in/almeidawg) · [Site](https://wgalmeida.com.br) · william@wgalmeida.com.br · +55 11 98465-0002
-
----
-
-> *"Não programo por diversão — programo para resolver problemas reais de negócio. O resultado é sistema funcionando, performance auditada e cliente satisfeito."*
+For a project inquiry, share the problem, current stack and desired outcome.
